@@ -1,113 +1,81 @@
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/main/img/welcome.svg" alt="Welcome Banner">
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-light.svg" alt="Melaku Demeke. Open-source tools for the Ethiopian calendar and Ethiopian payments. The banner shows today's Ethiopian date, with one woven diamond for each day of the month.">
+</picture>
 
-<div align="center">
+<br>
 
-<!-- Header Section -->
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=435&lines=Software+Developer;Full-Stack+Engineer;Open+Source+Enthusiast" alt="Typing SVG">
-<p>Building innovative solutions and contributing to the world of open-source.</p>
+I'm a full-stack developer in Ethiopia. Ethiopia has its own calendar, its own numerals and its own payment network, and most software supports none of them. I write the libraries that fix that, and I'm open to remote work.
 
-<!-- Social Links & Badges -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f6b45?style=for-the-badge)](https://www.linkedin.com/in/melaku-demeke/) [![Email](https://img.shields.io/badge/Email-1f6b45?style=for-the-badge&logo=gmail&logoColor=white)](mailto:melaku.demeke789@gmail.com) [![X](https://img.shields.io/badge/Twitter-1f6b45?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MelakuDemeke_) [![Instagram](https://img.shields.io/badge/Instagram-1f6b45?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/m314ku/) [![Kenat website](https://img.shields.io/badge/kenat.et-1f6b45?style=for-the-badge)](https://kenat.et) [![GitHub followers](https://img.shields.io/github/followers/MelakuDemeke?style=for-the-badge&logo=github&logoColor=white&label=followers&labelColor=1c1a17&color=b8291c)](https://github.com/MelakuDemeke?tab=followers) ![Profile views](https://komarev.com/ghpvc/?username=MelakuDemeke&style=for-the-badge&label=profile+views&color=b8291c)
 
-<p>
-<a href="https://www.linkedin.com/in/melaku-demeke/" target="_blank">
-<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>
-<a href="https://github.com/MelakuDemeke" target="_blank">
-<img src="https://img.shields.io/github/followers/MelakuDemeke?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Follow" target="_blank">
-</a>
-<a href="mailto:melaku.demeke789@gmail.com">
-<img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-</a>
-<a href="https://www.instagram.com/m314ku/">
-<img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-</a>
-</p>
+## Top projects
 
-<!-- Profile Views & Other Badges -->
+| Project | What it does | Stars | Forks |
+| :-- | :-- | :-: | :-: |
+| **[Kenat](https://github.com/MelakuDemeke/kenat)** | The Ethiopian calendar for JavaScript and TypeScript | ![stars](https://img.shields.io/github/stars/MelakuDemeke/kenat?style=flat-square&label=&color=b97a08) | ![forks](https://img.shields.io/github/forks/MelakuDemeke/kenat?style=flat-square&label=&color=59636e) |
+| **[Telebirr for PHP](https://github.com/MelakuDemeke/telebirr-php)** | Telebirr web checkout and in-app payments | ![stars](https://img.shields.io/github/stars/MelakuDemeke/telebirr-php?style=flat-square&label=&color=b97a08) | ![forks](https://img.shields.io/github/forks/MelakuDemeke/telebirr-php?style=flat-square&label=&color=59636e) |
+| **[ALX plan to Google Calendar](https://github.com/MelakuDemeke/Alx-plan-to-google-calendar)** | Chrome extension that puts ALX schedules in your calendar | ![stars](https://img.shields.io/github/stars/MelakuDemeke/Alx-plan-to-google-calendar?style=flat-square&label=&color=b97a08) | ![forks](https://img.shields.io/github/forks/MelakuDemeke/Alx-plan-to-google-calendar?style=flat-square&label=&color=59636e) |
+| **[Telebirr helper](https://github.com/MelakuDemeke/telebirr)** | Web tool that prepares telebirr requests for Postman | ![stars](https://img.shields.io/github/stars/MelakuDemeke/telebirr?style=flat-square&label=&color=b97a08) | ![forks](https://img.shields.io/github/forks/MelakuDemeke/telebirr?style=flat-square&label=&color=59636e) |
+| **[Telebirr for JS](https://github.com/MelakuDemeke/telebirr-js)** | Telebirr payments for Node.js, fully typed | ![stars](https://img.shields.io/github/stars/MelakuDemeke/telebirr-js?style=flat-square&label=&color=b97a08) | ![forks](https://img.shields.io/github/forks/MelakuDemeke/telebirr-js?style=flat-square&label=&color=59636e) |
+| **[Kenat for Dart](https://github.com/MelakuDemeke/kenat-dart)** | The Ethiopian calendar for Dart and Flutter | ![stars](https://img.shields.io/github/stars/MelakuDemeke/kenat-dart?style=flat-square&label=&color=b97a08) | ![forks](https://img.shields.io/github/forks/MelakuDemeke/kenat-dart?style=flat-square&label=&color=59636e) |
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=MelakuDemeke" alt="Profile views"/>
-<img src="https://img.shields.io/badge/Melaku%20Demeke-is%20Available%20for%20a%20Remote%20Work-greenyellow" />
-<a href="https://user-badge.committers.top/ethiopia_private/MelakuDemeke">
-<img src="https://user-badge.committers.top/ethiopia_private/MelakuDemeke.svg" alt="committers.top badge"/>
-</a>
-</p>
+## GitHub stats
 
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-light.svg" alt="GitHub stats, updated daily: contributions in the past year, stars, current and longest streak, and the five languages used most in public code.">
+</picture>
 
-<h2 align="center">My GitHub Stats</h2>
+## Kenat ቀናት
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=MelakuDemeke&show_icons=true&theme=github_dark&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf" alt="Melaku's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MelakuDemeke&layout=compact&theme=github_dark&hide_border=true&title_color=00bfbf&icon_color=00bfbf" alt="Melaku's Top Languages" />
-</p>
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MelakuDemeke&theme=dark&hide_border=true&border_radius=5&date_format=M%20j%5B%2C%20Y%5D&background=0D1117" alt="Melaku's GitHub streak" />
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MelakuDemeke&theme=algolia" alt="GitHub Profile Summary" />
-</p>
+[![Kenat on npm](https://img.shields.io/npm/v/kenat?style=flat&label=npm&color=b8291c)](https://www.npmjs.com/package/kenat)
 
-<h2 align="center">Technologies I Work With</h2>
+A complete Ethiopian calendar for code: date conversion, 13-month arithmetic, Ge'ez numerals, and public holidays. Movable feasts are worked out with Bahire Hasab, the traditional church computation.
 
-<p align="center">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
+```js
+import Kenat, { getHoliday, toGeez } from 'kenat';
 
-<h2 align="center">Pinned Projects</h2>
+const today = new Kenat('2019/4/7');
 
-<table align="center">
-<thead align="center">
-<tr style="border: none;">
-<td><b>📇 Index</b></td>
-<td><b>🛄 Projects</b></td>
-<td><b>👨‍💻 Technology Used</b></td>
-<td><b>⭐ Stars</b></td>
-<td><b>🍴 Forks</b></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td align="center">1</td>
-<td><a href="https://github.com/MelakuDemeke/telebirr-php"><b>Telebirr Library for PHP</b></a></td>
-<td align="center">PHP</td>
-<td align="center"><img alt="Stars" src="https://img.shields.io/github/stars/MelakuDemeke/telebirr-php?style=flat-square&labelColor=343b41"></td>
-<td align="center"><img alt="Forks" src="https://img.shields.io/github/forks/MelakuDemeke/telebirr-php?style=flat-square&labelColor=343b41"></td>
-</tr>
-<tr>
-<td align="center">2</td>
-<td><a href="https://github.com/MelakuDemeke/telebirr"><b>Telebirr Helper</b></a></td>
-<td align="center">PHP | CSS | Js | Bootstrap</td>
-<td align="center"><img alt="Stars" src="https://img.shields.io/github/stars/MelakuDemeke/telebirr?style=flat-square&labelColor=343b41"></td>
-<td align="center"><img alt="Forks" src="https://img.shields.io/github/forks/MelakuDemeke/telebirr?style=flat-square&labelColor=343b41"></td>
-</tr>
-<tr>
-<td align="center">3</td>
-<td><a href="https://github.com/MelakuDemeke/tindog"><b>tindog tinder clone</b></a></td>
-<td align="center">HTML | CSS | Js | Bootstrap</td>
-<td align="center"><img alt="Stars" src="https://img.shields.io/github/stars/MelakuDemeke/tindog?style=flat-square&labelColor=343b41"></td>
-<td align="center"><img alt="Forks" src="https://img.shields.io/github/forks/MelakuDemeke/tindog?style=flat-square&labelColor=343b41"></td>
-</tr>
-<tr>
-<td align="center">4</td>
-<td><a href="https://github.com/MelakuDemeke/blog-web"><b>blog-web Helper</b></a></td>
-<td align="center">Node.js | ejs | Mongo | Express</td>
-<td align="center"><img alt="Stars" src="https://img.shields.io/github/stars/MelakuDemeke/blog-web?style=flat-square&labelColor=343b41"></td>
-<td align="center"><img alt="Forks" src="https://img.shields.io/github/forks/MelakuDemeke/blog-web?style=flat-square&labelColor=343b41"></td>
-</tr>
-</tbody>
-</table>
+today.format({ lang: 'english', showWeekday: true }); // "Wednesday, Tahsas 7 2019"
+today.add(3, 'months').getGregorian();                // { year: 2027, month: 3, day: 16 }
+getHoliday('fasika', 2019).gregorian;                 // { year: 2027, month: 5, day: 2 }
+toGeez(2019);                                         // "፳፻፲፱"
+```
 
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/main/img/footer.svg" alt="Footer Banner">
-</div>
+| Where you work | Install | Source |
+| :-- | :-- | :-- |
+| JavaScript, TypeScript | `npm install kenat` | [kenat](https://github.com/MelakuDemeke/kenat) |
+| Python | `pip install kenat` | [kenat_py](https://github.com/MelakuDemeke/kenat_py) |
+| Dart, Flutter | `dart pub add kenat` | [kenat-dart](https://github.com/MelakuDemeke/kenat-dart) |
+| PHP | `composer require melakudemeke/kenat-php` | [kenat-php](https://github.com/MelakuDemeke/kenat-php) |
+| React | `npm install kenat-ui` | [kenat-ui](https://github.com/MelakuDemeke/kenat-ui) |
+| Terminal | `npm install -g kenat-cli` | [kenat-cli](https://github.com/MelakuDemeke/kenat-cli) |
+| Chrome and Firefox new tab | Build from source | [kenat_chrome-extension](https://github.com/MelakuDemeke/kenat_chrome-extension) |
+
+## Telebirr
+
+[![telebirr-php downloads](https://img.shields.io/packagist/dt/melaku/telebirr?style=flat&label=packagist%20downloads&color=b8291c)](https://packagist.org/packages/melaku/telebirr)
+
+Unofficial libraries for taking payments with telebirr, Ethio telecom's mobile money service. The server libraries handle tokens, signing, web checkout and payment notifications. The Flutter plugin opens the telebirr app and returns the result.
+
+| Where you work | Install | Source |
+| :-- | :-- | :-- |
+| PHP | `composer require melaku/telebirr` | [telebirr-php](https://github.com/MelakuDemeke/telebirr-php) |
+| Node.js, TypeScript | `npm install @melakudemeke/telebirr-js` | [telebirr-js](https://github.com/MelakuDemeke/telebirr-js) |
+| Flutter | `flutter pub add telebirr_inapp` | [telebirr_inapp](https://github.com/MelakuDemeke/telebirr_inapp) |
+
+## Also working on
+
+- **[EOTC Bible](https://github.com/EOTCOpenSource/bible_mobile_app)**: a Flutter reader for the 81-book Ethiopian Orthodox canon. I contribute to the app, its [backend](https://github.com/EOTCOpenSource/EOTCbibleBE) and its [dataset](https://github.com/EOTCOpenSource/bible-dataset).
+- **[kenat-java](https://github.com/henaorth16/kenat-java)**: a community port of Kenat. I helped bring it up to date with the TypeScript version.
+- **[LendLoop](https://github.com/MelakuDemeke/lendloop)**: a tool-lending board for neighbours, built with Next.js, Convex, Clerk and n8n.
+
+<br>
+
+<sub>The banner and stats are redrawn just after midnight in Addis Ababa by <a href="scripts">two short scripts</a>; the date comes from Kenat. Green days have passed, red is today, gold is a public holiday.</sub>
