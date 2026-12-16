@@ -4,7 +4,7 @@ process.env.TZ = 'Africa/Addis_Ababa';
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import Kenat, { getHolidaysForYear, HolidayTags, monthNames, toGeez } from 'kenat';
-import { THEMES, text, diamond, svg } from './draw.mjs';
+import { AUTO, THEMES, text, diamond, svg } from './draw.mjs';
 
 /* ---------- the date ---------- */
 
@@ -79,12 +79,12 @@ function narrow(t) {
     tibeb({ x: 0, y: 208, width: W, perRow: 10, t }),
     text(longDate, { x: 1, y: 388, size: 20, font: 'sansBold', fill: t.ink }),
     text(nextText, { x: 1, y: 418, size: 20, font: 'sansBold', fill: t.feast }),
-  ].join('\n'));
+  ].join('\n'), { card: true });
 }
 
 mkdirSync('dist', { recursive: true });
 for (const [name, t] of Object.entries(THEMES)) {
   writeFileSync(`dist/today-${name}.svg`, wide(t));
-  writeFileSync(`dist/today-${name}-narrow.svg`, narrow(t));
 }
+writeFileSync('dist/today-phone.svg', narrow(AUTO));
 console.log(`${longDate} | ${gregorian} | ${nextText}`);

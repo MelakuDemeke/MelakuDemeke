@@ -1,6 +1,5 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-light-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/today-light.svg" alt="Melaku Demeke. Open-source tools for the Ethiopian calendar and Ethiopian payments. The banner shows today's Ethiopian date, with one woven diamond for each day of the month.">
 </picture>
@@ -25,8 +24,7 @@ I'm a full-stack developer in Ethiopia. Ethiopia has its own calendar, its own n
 ## GitHub stats
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-light-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/stats-light.svg" alt="GitHub stats, updated daily: contributions in the past year, stars, current and longest streak, and the five languages used most in public code.">
 </picture>

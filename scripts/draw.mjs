@@ -38,10 +38,20 @@ export function diamond(cx, cy, cell, keep) {
   return d;
 }
 
-export function svg(w, h, title, body) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" shape-rendering="geometricPrecision">
+// The phone images carry both themes and their own background. GitHub rewrites any
+// <source> that mentions prefers-color-scheme when a reader has picked a fixed
+// theme, dropping its max-width, so the phone <source> must not mention it.
+export const AUTO = Object.fromEntries(Object.keys(THEMES.light).map((k) => [k, `var(--${k})`]));
+const vars = (t) => Object.entries(t).map(([k, v]) => `--${k}:${v}`).join(';');
+const CARD = `svg{${vars(THEMES.light)};--bg:#fff}@media(prefers-color-scheme:dark){svg{${vars(THEMES.dark)};--bg:#0d1117}}`;
+
+export function svg(w, h, title, body, { card = false } = {}) {
+  const pad = card ? 16 : 0;
+  const [vw, vh] = [w + pad * 2, h + pad * 2];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${-pad} ${-pad} ${vw} ${vh}" width="${vw}" height="${vh}" role="img" shape-rendering="geometricPrecision">
 <title>${title}</title>
-<style>.w{animation:w .5s ease-out backwards}@keyframes w{from{opacity:0}}@media(prefers-reduced-motion:reduce){.w{animation:none}}</style>
+<style>${card ? CARD : ''}.w{animation:w .5s ease-out backwards}@keyframes w{from{opacity:0}}@media(prefers-reduced-motion:reduce){.w{animation:none}}</style>
+${card ? `<rect x="${-pad}" y="${-pad}" width="${vw}" height="${vh}" rx="12" fill="var(--bg)"/>` : ''}
 ${body}
 </svg>
 `;

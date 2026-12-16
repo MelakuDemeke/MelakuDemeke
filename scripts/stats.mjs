@@ -1,6 +1,6 @@
 // Draws the stats card from GitHub's own API. Needs GITHUB_TOKEN.
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { THEMES, text, diamond, svg } from './draw.mjs';
+import { AUTO, THEMES, text, diamond, svg } from './draw.mjs';
 
 const LOGIN = 'MelakuDemeke';
 
@@ -100,12 +100,12 @@ function narrow(t) {
     ...tiles.map((v, i) => tile(i === 0 ? [v[0], 'contributions, past year'] : v, 1 + (i % 2) * 220, 42 + Math.floor(i / 2) * 92, 40, 17, t)),
     text('Public code by language', { x: 1, y: 222, size: 17, font: 'sans', fill: t.muted }),
     bars({ x: 1, y: 262, width: 418, rowH: 36, nameW: 112, size: 20, t }),
-  ].join('\n'));
+  ].join('\n'), { card: true });
 }
 
 mkdirSync('dist', { recursive: true });
 for (const [name, t] of Object.entries(THEMES)) {
   writeFileSync(`dist/stats-${name}.svg`, wide(t));
-  writeFileSync(`dist/stats-${name}-narrow.svg`, narrow(t));
 }
+writeFileSync('dist/stats-phone.svg', narrow(AUTO));
 console.log(title);
