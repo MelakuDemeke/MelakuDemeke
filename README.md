@@ -6,9 +6,13 @@
 
 <br>
 
+<img align="right" width="36%" src="https://raw.githubusercontent.com/MelakuDemeke/MelakuDemeke/output/portrait.svg" alt="ASCII portrait of Melaku Demeke, drawn in characters from the GitHub profile photo.">
+
 I'm a full-stack developer in Ethiopia. Ethiopia has its own calendar, its own numerals and its own payment network, and most software supports none of them. I write the libraries that fix that, and I'm open to remote work.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1f6b45?style=for-the-badge)](https://www.linkedin.com/in/melaku-demeke/) [![Email](https://img.shields.io/badge/Email-1f6b45?style=for-the-badge&logo=gmail&logoColor=white)](mailto:melaku.demeke789@gmail.com) [![X](https://img.shields.io/badge/Twitter-1f6b45?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MelakuDemeke_) [![Instagram](https://img.shields.io/badge/Instagram-1f6b45?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/m314ku/) [![Kenat website](https://img.shields.io/badge/kenat.et-1f6b45?style=for-the-badge)](https://kenat.et) [![GitHub followers](https://img.shields.io/github/followers/MelakuDemeke?style=for-the-badge&logo=github&logoColor=white&label=followers&labelColor=1c1a17&color=b8291c)](https://github.com/MelakuDemeke?tab=followers) ![Profile views](https://komarev.com/ghpvc/?username=MelakuDemeke&style=for-the-badge&label=profile+views&color=b8291c)
+
+<br clear="right">
 
 ## Top projects
 
@@ -76,4 +80,4 @@ Unofficial libraries for taking payments with telebirr, Ethio telecom's mobile m
 
 <br>
 
-<sub>The banner and stats are redrawn just after midnight in Addis Ababa by <a href="scripts">two short scripts</a>; the date comes from Kenat. Green days have passed, red is today, gold is a public holiday.</sub>
+<sub>The banner, stats and portrait are redrawn just after midnight in Addis Ababa by <a href="scripts">three short scripts</a>; the date comes from Kenat, and the portrait follows <a href="https://github.com/developerpreetiverma/ascii-portrait">ascii-portrait</a>. Green days have passed, red is today, gold is a public holiday.</sub>

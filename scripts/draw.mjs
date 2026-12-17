@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 import opentype from 'opentype.js';
 
 const require = createRequire(import.meta.url);
-const load = (spec) => {
+export const load = (spec) => {
   const b = readFileSync(require.resolve(spec));
   return opentype.parse(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength));
 };

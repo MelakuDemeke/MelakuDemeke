@@ -5,11 +5,14 @@
   "packageManager": "pnpm@12.16.1",
   "scripts": {
     "banner": "node scripts/banner.mjs",
-    "stats": "node scripts/stats.mjs"
+    "stats": "node scripts/stats.mjs",
+    "portrait": "node scripts/portrait.mjs"
   },
   "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
     "@fontsource/noto-serif-ethiopic": "^5.3.1",
+    "jimp": "^2.3.1",
     "kenat": "^4.0.3",
     "opentype.js": "^2.0.2"
   }

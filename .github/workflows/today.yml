@@ -23,13 +23,15 @@ jobs:
         with:
           node-version: 22
       - run: pnpm install --frozen-lockfile
-      # Start from yesterday's images, so a failed stats request keeps the old card.
+      # Start from yesterday's images, so a failed stats or portrait step keeps the old one.
       - run: git clone -q --depth 1 -b output "https://github.com/${{ github.repository }}" dist && rm -rf dist/.git || mkdir -p dist
       - run: pnpm run banner
       - run: pnpm run stats
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - run: pnpm run portrait
+        continue-on-error: true
       # The images live alone on the "output" branch, replaced each day,
       # so the history of main stays readable.
       - name: Publish to the output branch
@@ -39,5 +41,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add .
-          git commit -q -m 'Banner and stats for today'
+          git commit -q -m 'Banner, stats and portrait for today'
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" output
